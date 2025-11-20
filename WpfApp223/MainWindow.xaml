@@ -1,0 +1,21 @@
+﻿<Window x:Class="FractalApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Фрактальная Графика" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Background="LightBlue" Margin="10">
+            <Button x:Name="btnFractal1" Content="Фрактал Дерево" 
+                    Click="btnFractal1_Click" Margin="5"/>
+            <Button x:Name="btnFractal2" Content="Фрактал Снежинка" 
+                    Click="btnFractal2_Click" Margin="5"/>
+        </StackPanel>
+
+        <Frame x:Name="mainFrame" Grid.Row="1" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>

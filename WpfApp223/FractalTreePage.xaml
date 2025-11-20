@@ -1,0 +1,23 @@
+﻿<Page x:Class="FractalApp.FractalTreePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Фрактальное Дерево">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Глубина рекурсии:" VerticalAlignment="Center" Margin="5"/>
+            <TextBox x:Name="txtDepth" Text="10" Width="50" Margin="5"/>
+            <TextBlock Text="Угол:" VerticalAlignment="Center" Margin="5"/>
+            <TextBox x:Name="txtAngle" Text="45" Width="50" Margin="5"/>
+            <TextBlock Text="Длина:" VerticalAlignment="Center" Margin="5"/>
+            <TextBox x:Name="txtLength" Text="100" Width="50" Margin="5"/>
+            <Button Content="Построить" Click="BtnDraw_Click" Margin="5" Padding="10,5"/>
+        </StackPanel>
+
+        <Canvas x:Name="fractalCanvas" Grid.Row="1" Background="White"/>
+    </Grid>
+</Page>

@@ -1,0 +1,19 @@
+﻿<Page x:Class="FractalApp.SnowflakePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Снежинка Коха">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Итерации:" VerticalAlignment="Center" Margin="5"/>
+            <TextBox x:Name="txtIterations" Text="4" Width="50" Margin="5"/>
+            <Button Content="Построить" Click="BtnDraw_Click" Margin="5" Padding="10,5"/>
+        </StackPanel>
+
+        <Canvas x:Name="snowflakeCanvas" Grid.Row="1" Background="LightCyan"/>
+    </Grid>
+</Page>
